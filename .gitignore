@@ -1,0 +1,56 @@
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+.venv/
+venv/
+env/
+staticfiles/
+media/
+*.log
+.DS_Store
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+
+# Entorno virtual
+venv/
+env/
+.venv/
+
+# Django
+*.pot
+*.pyc
+db.sqlite3
+media/
+
+# Archivos sensibles
+.env
+*.env
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Migraciones (opcional si quieres ignorarlas)
+# */migrations/*
+# !*/migrations/__init__.py
+
+# Archivos estáticos compilados
+staticfiles/
+
+# Coverage / testing
+.coverage
+htmlcov/
+
+# Node (si usas frontend)
+node_modules/

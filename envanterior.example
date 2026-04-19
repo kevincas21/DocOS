@@ -1,0 +1,19 @@
+# ─── Django ──────────────────────────────────────────────
+DJANGO_SECRET_KEY=change-me-to-a-long-random-string
+DJANGO_DEBUG=True
+DJANGO_ALLOWED_HOSTS=localhost,127.0.0.1
+DJANGO_TIME_ZONE=America/Santo_Domingo
+DJANGO_SETTINGS_MODULE=config.settings.development
+
+# ─── PostgreSQL ──────────────────────────────────────────
+POSTGRES_DB=docos
+POSTGRES_USER=docos
+POSTGRES_PASSWORD=docos
+POSTGRES_HOST=db
+POSTGRES_PORT=5432
+
+# ─── Redis / Celery ──────────────────────────────────────
+REDIS_URL=redis://redis:6379/0
+
+# ─── CORS (frontend React) ───────────────────────────────
+CORS_ALLOWED_ORIGINS=http://localhost:5173,http://localhost:3000
